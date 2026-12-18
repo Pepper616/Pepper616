@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hey folks, I'm Pepper616
 
-<!--
-**Pepper616/Pepper616** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer who big on sci-fi movies
 
-Here are some ideas to get you started:
+> Keep it simple. | Backend developer • rock climbing & pixel art 🧪 ☕
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Python & pandas` · `Java` · `Python & SQL` · `R` · `Dart` · `JavaScript & Node.js`
+
+### Off-screen
+
+- Into running and trail running
+- Always up for a good book recommendation
+
+### Interests
+
+- databases
+- clean code
+- open source
